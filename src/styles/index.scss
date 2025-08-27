@@ -1,0 +1,6 @@
+// 引入全局CSS变量（AI主题）
+@use './variable.scss';
+//引入清除默认样式
+@use './reset.scss';
+//引入全局样式
+@use './global.scss';

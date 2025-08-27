@@ -1,0 +1,52 @@
+//此文件作用:给项目提供scss全局变量（CSS变量形式，全局AI主题配色）
+
+:root {
+  /* 基础色（浅色偏蓝） */
+  --main-color: #2563eb; /* 蓝：按钮/主色 */
+  --sub-color: #475569; /* 次级文字 */
+  --bg-color: #f3f7fd; /* 浅背景 */
+  --card-color: #ffffff; /* 卡片白 */
+  --btn-color: #2563eb; /* 主要按钮色 */
+
+  /* 交互与状态（蓝色系） */
+  --hover-bg: rgba(37, 99, 235, 0.1);
+  --hover-color: #1d4ed8;
+  --active-bg: rgba(37, 99, 235, 0.16);
+  --active-color: #3b82f6; /* 选中高亮蓝 */
+  --active-shadow: 0 6px 18px rgba(59, 130, 246, 0.24);
+  --active-border: 2px solid #3b82f6;
+  --active-icon-color: #3b82f6;
+
+  /* 渐变（蓝紫偏蓝） */
+  --gradient-main: linear-gradient(100deg, #2563eb 0%, #60a5fa 100%);
+  --gradient-orange: linear-gradient(135deg, #3b82f6 0%, #93c5fd 100%);
+  --gradient-pink: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%);
+  --gradient-cyan: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+  --gradient-purple: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+}
+
+/* 夜间霓虹主题（深色） */
+[data-theme='dark'] {
+  /* 基础色 */
+  --main-color: #8b5cf6; /* 电紫 */
+  --sub-color: #94a3b8; /* 次级文字（石板灰） */
+  --bg-color: #0e1628; /* 深空背景（略微调浅） */
+  --card-color: #131c31; /* 面板/卡片底色（略微调浅） */
+  --btn-color: #8b5cf6; /* 主要按钮色 */
+
+  /* 交互与状态 */
+  --hover-bg: rgba(139, 92, 246, 0.12);
+  --hover-color: #a78bfa;
+  --active-bg: rgba(34, 211, 238, 0.18);
+  --active-color: #22d3ee;
+  --active-shadow: 0 6px 18px rgba(34, 211, 238, 0.24);
+  --active-border: 2px solid #22d3ee;
+  --active-icon-color: #22d3ee;
+
+  /* 渐变 */
+  --gradient-main: linear-gradient(100deg, #8b5cf6 0%, #22d3ee 100%);
+  --gradient-orange: linear-gradient(135deg, #22d3ee 0%, #60a5fa 100%);
+  --gradient-pink: linear-gradient(135deg, #a78bfa 0%, #f472b6 100%);
+  --gradient-cyan: linear-gradient(135deg, #22d3ee 0%, #67e8f9 100%);
+  --gradient-purple: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+}
